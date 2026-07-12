@@ -1,0 +1,39 @@
+SYS_FIELD_NAME,FIELD_DESC
+YEAR,Year
+MONTH,Month
+DAY_OF_MONTH,Day of Month
+FL_DATE,Flight Date (yyyymmdd)
+OP_UNIQUE_CARRIER,"Unique Carrier Code. When the same code has been used by multiple carriers, a numeric suffix is used for earlier users, for example, PA, PA(1), PA(2). Use this field for analysis across a range of years."
+ORIGIN,Origin Airport
+ORIGIN_CITY_NAME,"Origin Airport, City Name"
+ORIGIN_STATE_ABR,"Origin Airport, State Code"
+DEST,Destination Airport
+DEST_CITY_NAME,"Destination Airport, City Name"
+DEST_STATE_ABR,"Destination Airport, State Code"
+CRS_DEP_TIME,CRS Departure Time (local time: hhmm)
+DEP_TIME,Actual Departure Time (local time: hhmm)
+DEP_DELAY,Difference in minutes between scheduled and actual departure time. Early departures show negative numbers.
+DEP_DELAY_NEW,Difference in minutes between scheduled and actual departure time. Early departures set to 0.
+DEP_DEL15,"Departure Delay Indicator, 15 Minutes or More (1=Yes)"
+DEP_DELAY_GROUP,"Departure Delay intervals, every (15 minutes from <-15 to >180)"
+CRS_ARR_TIME,CRS Arrival Time (local time: hhmm)
+ARR_TIME,Actual Arrival Time (local time: hhmm)
+ARR_DELAY,Difference in minutes between scheduled and actual arrival time. Early arrivals show negative numbers.
+ARR_DELAY_NEW,Difference in minutes between scheduled and actual arrival time. Early arrivals set to 0.
+ARR_DEL15,"Arrival Delay Indicator, 15 Minutes or More (1=Yes)"
+CANCELLED,Cancelled Flight Indicator (1=Yes)
+CRS_ELAPSED_TIME,"CRS Elapsed Time of Flight, in Minutes"
+ACTUAL_ELAPSED_TIME,"Elapsed Time of Flight, in Minutes"
+AIR_TIME,"Flight Time, in Minutes"
+FLIGHTS,Number of Flights
+DISTANCE,Distance between airports (miles)
+CARRIER_DELAY,"Carrier Delay, in Minutes"
+WEATHER_DELAY,"Weather Delay, in Minutes"
+NAS_DELAY,"National Air System Delay, in Minutes"
+SECURITY_DELAY,"Security Delay, in Minutes"
+LATE_AIRCRAFT_DELAY,"Late Aircraft Delay, in Minutes"
+TOTAL_ADD_GTIME,Total Ground Time Away from Gate for Gate Return or Cancelled Flight
+LONGEST_ADD_GTIME,Longest Time Away from Gate for Gate Return or Cancelled Flight
+DIV_AIRPORT_LANDINGS,Number of Diverted Airport Landings
+DIV_ACTUAL_ELAPSED_TIME,"Elapsed Time of Diverted Flight Reaching Scheduled Destination, in Minutes.  The ActualElapsedTime column remains NULL for all diverted flights."
+DIV_ARR_DELAY,Difference in minutes between scheduled and actual arrival time for a diverted flight reaching scheduled destination.  The ArrDelay column remains NULL for all diverted flights.

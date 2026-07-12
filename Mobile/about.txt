@@ -1,0 +1,16 @@
+About Dataset
+
+The dataset contains a total of 12 columns with various data types, including float64, int64, and object types.
+
+    ratings: 1-5 rating and the ratings of the mobile phones, represented as floating-point numbers.
+    price: The price of the mobile phones, given as integer values i rupees.
+    imgURL: URLs pointing to images of the mobile phones.
+    corpus: Textual information related to the mobile phones, possibly descriptions or specifications.
+    brand: The brand of the mobile phones, categorized as object data.
+    mobile_name: The name or model of the mobile phones.
+    color: The color variants available for the mobile phones.
+    storage: The storage capacity of the mobile phones, specified in integer values in GB.
+    system: The operating system used by the mobile phones, categorized as object data.
+    processor_type: The type of processor used in the mobile phones, categorized as object data.
+    resolution: The screen resolution specification of the mobile phones.
+    size: The size of the mobile phones, likely referring to the screen size, represented as floating-point numbers in inches.

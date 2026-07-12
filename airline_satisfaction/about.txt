@@ -1,0 +1,89 @@
+https://www.kaggle.com/datasets/rustam32/real-airline-passenger-satisfaction-dataset
+
+Column 	Description
+process 	Passenger process type: boarding or disembarkation.
+month 	Month when the survey was collected.
+flight_type 	Flight type: domestic or international.
+connection 	Whether the boarding passenger started at the airport or was connecting. Not applicable for disembarkation.
+ticket_purchased_by 	Who purchased the ticket: passenger or third party.
+ticket_purchase_channel 	Channel used to buy the ticket, such as airline website/app, agency, phone, miles, etc.
+transport_to_airport 	Main transport mode used to reach the airport.
+has_disability 	Passenger disability status or type.
+uses_assistive_device 	Assistive device used by the passenger, if applicable.
+requested_special_assistance 	Whether and how the passenger requested special assistance.
+disembarkation_method_used 	Method used for disembarkation, such as jet bridge, ramp, stairs, bus, etc.
+disembarkation_method_rating 	Rating of the disembarkation method.
+used_parking 	Whether the passenger used airport parking.
+curbside_dropoff_ease 	Rating of curbside drop-off ease.
+transport_options_to_airport 	Rating of available transportation options to the airport.
+checkin_method 	Method used for check-in.
+checkin_process 	Rating of the overall check-in process.
+checkin_queue_wait_time 	Rating of check-in queue waiting time.
+checkin_queue_organization 	Rating of check-in queue organization.
+self_service_kiosk_quantity 	Rating of the number of self-service airline kiosks.
+checkin_counter_quantity 	Rating of the number of check-in counters.
+staff_courtesy 	Rating of staff courtesy.
+checkin_service_time 	Rating of check-in service time.
+ticket_purchase_process 	Rating of the ticket purchase process.
+airline_service 	Rating of airline service.
+security_screening_process 	Rating of the security screening process.
+security_queue_wait_time 	Rating of security queue waiting time.
+security_queue_organization 	Rating of security queue organization.
+security_staff_service 	Rating of security staff service.
+immigration_control 	Rating of immigration control.
+immigration_queue_wait_time 	Rating of immigration queue waiting time.
+immigration_queue_organization 	Rating of immigration queue organization.
+immigration_staff_service 	Rating of immigration staff service.
+service_window_quantity 	Rating of the number of service windows/counters.
+customs_control 	Rating of customs control.
+customs_queue_wait_time 	Rating of customs queue waiting time.
+customs_queue_organization 	Rating of customs queue organization.
+customs_staff_service 	Rating of customs staff service.
+food_beverage_outlets 	Rating of food and beverage outlets.
+food_beverage_outlet_quantity 	Rating of the number of food and beverage outlets.
+food_beverage_quality_variety 	Rating of food and beverage quality and variety.
+food_beverage_price_quality 	Rating of food and beverage price-quality ratio.
+retail_outlets 	Rating of retail/commercial outlets.
+retail_outlet_quantity 	Rating of the number of retail outlets.
+retail_quality_variety 	Rating of retail quality and variety.
+retail_price_quality 	Rating of retail price-quality ratio.
+parking 	Rating of airport parking.
+parking_facility_quality 	Rating of parking facility quality.
+parking_space_availability_ease 	Rating of ease of finding parking spaces.
+parking_terminal_access_ease 	Rating of ease of access from parking to terminal.
+parking_value_for_money 	Rating of parking value for money.
+location_and_movement 	Rating of airport location and passenger movement.
+signage 	Rating of airport signage and wayfinding.
+flight_information_display_availability 	Rating of availability of flight information displays.
+terminal_accessibility 	Rating of terminal accessibility.
+boarding_lounge_comfort 	Rating of boarding lounge comfort.
+thermal_comfort 	Rating of thermal comfort.
+acoustic_comfort 	Rating of acoustic comfort.
+seat_availability 	Rating of seat availability.
+reserved_seat_availability 	Rating of reserved seat availability.
+power_outlet_availability 	Rating of power outlet availability.
+airport_internet 	Rating of airport-provided internet.
+internet_connection_speed 	Rating of internet connection speed.
+network_access_ease 	Rating of ease of accessing the network.
+restrooms 	Rating of airport restrooms.
+restroom_quantity 	Rating of restroom quantity.
+restroom_cleanliness 	Rating of restroom cleanliness.
+restroom_maintenance 	Rating of restroom maintenance.
+overall_airport_cleanliness 	Rating of overall airport cleanliness.
+baggage_claim_process 	Rating of baggage claim process.
+baggage_carousel_identification_ease 	Rating of ease of identifying the baggage carousel.
+baggage_claim_time 	Rating of baggage claim time.
+baggage_integrity 	Rating of baggage integrity after claim.
+nationality 	Passenger nationality group.
+gender 	Passenger gender.
+age_group 	Passenger age group.
+education 	Passenger education level.
+household_income 	Passenger household income group.
+traveling_alone 	Whether the passenger was traveling alone.
+number_of_companions 	Number of companions traveling with the passenger.
+trip_purpose 	Main purpose of the trip.
+trips_last_12_months 	Number of trips taken in the last 12 months.
+used_airport_before_last_12_months 	Whether the passenger had used the airport before in the last 12 months.
+arrival_lead_time 	Arrival lead time before flight, converted to seconds.
+connection_wait_time 	Connection waiting time, converted to seconds.
+liked 	Binary target: 1 if overall satisfaction is 4 or 5, otherwise 0.

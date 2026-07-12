@@ -1,0 +1,44 @@
+{
+  "name": "Python Data Science",
+
+  "build": {
+    "dockerfile": "../Dockerfile"
+  },
+
+  "workspaceFolder": "/workspace",
+
+   "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.debugpy",
+        "ms-python.vscode-pylance",
+        "ms-toolsai.jupyter",
+        "ms-toolsai.jupyter-cell-tags",
+        "ms-toolsai.jupyter-keymap",
+        "esbenp.prettier-vscode",
+        "sdras.night-owl"
+      ],
+
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+
+        "editor.formatOnSave": true,
+
+        "files.autoSave": "afterDelay",
+
+        "editor.bracketPairColorization.enabled": true,
+
+        "editor.guides.bracketPairs": true,
+
+        "editor.inlineSuggest.enabled": true,
+
+        "editor.suggestOnTriggerCharacters": true,
+
+        "python.analysis.typeCheckingMode": "basic"
+      }
+    }
+  }
+}

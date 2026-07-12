@@ -1,0 +1,25 @@
+https://www.kaggle.com/datasets/eduardopalmieri/nba-player-stats-season-2526
+
+NBA Player Game Logs Dataset
+
+This dataset contains detailed game-by-game statistics for NBA players.
+Performance metrics such as field goals, three-pointers, free throws, rebounds, assists, steals, blocks, turnovers, fouls, points, plus/minus, and game score.
+
+Key Features:
+
+Player name, team, opponent, and game result
+
+Shooting statistics (FG, FGA, FG%, 3P, 3PA, 3P%, FT, FTA, FT%)
+
+Rebounding and playmaking (ORB, DRB, TRB, AST)
+
+Defensive stats (STL, BLK)
+
+Efficiency metrics (+/- and Game Score)
+
+Date of each game
+
+This dataset is ideal for sports analytics, machine learning projects, and performance trend analysis in basketball.
+
+
+procentowo predykcję ile pkt zdobędzie w takim tempie
